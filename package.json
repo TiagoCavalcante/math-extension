@@ -1,0 +1,46 @@
+{
+  "name": "math",
+  "displayName": "Math",
+  "description": "Private VS Code commands for a local math repository.",
+  "version": "0.0.1",
+  "publisher": "private",
+  "private": true,
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [
+    "onCommand:math.newCourse",
+    "onCommand:math.newPSet",
+    "onCommand:math.checkStructure"
+  ],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "math.newCourse",
+        "title": "Math: New Course"
+      },
+      {
+        "command": "math.newPSet",
+        "title": "Math: New PSet"
+      },
+      {
+        "command": "math.checkStructure",
+        "title": "Math: Check Structure"
+      }
+    ]
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.30",
+    "@types/vscode": "^1.85.0",
+    "typescript": "^5.4.2"
+  }
+}
